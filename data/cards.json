@@ -2,13 +2,13 @@
     "schema_version": 1,
     "game": "Origins TCG",
     "appid": 4429430,
-    "updated_at": "2026-12-23T18:15:28.402622+00:00",
+    "updated_at": "2026-12-23T23:58:59.908877+00:00",
     "summary": {
-        "total_cards": 633,
+        "total_cards": 659,
         "unique_names": 48,
         "unique_rarities": 4,
         "unique_sets": 1,
-        "total_records": 633
+        "total_records": 659
     },
     "filters": {
         "grades": [
@@ -145,9 +145,9 @@
             "7.5": null,
             "8": 1.0,
             "8.5": 1.0,
-            "9": 1.0,
+            "9": null,
             "9.5": 1.0,
-            "Total": 5.0
+            "Total": 4.0
         },
         {
             "name": "Dracula",
@@ -170,11 +170,11 @@
             "6.5": null,
             "7": null,
             "7.5": null,
-            "8": 1.0,
+            "8": null,
             "8.5": null,
             "9": null,
             "9.5": 1.0,
-            "Total": 3.0
+            "Total": 2.0
         },
         {
             "name": "King Arthur",
@@ -199,9 +199,9 @@
             "7.5": null,
             "8": 2.0,
             "8.5": null,
-            "9": 1.0,
+            "9": null,
             "9.5": 1.0,
-            "Total": 6.0
+            "Total": 5.0
         },
         {
             "name": "Mulan",
@@ -253,9 +253,9 @@
             "7.5": null,
             "8": null,
             "8.5": 1.0,
-            "9": 1.0,
+            "9": null,
             "9.5": null,
-            "Total": 3.0
+            "Total": 2.0
         },
         {
             "name": "Beauty",
@@ -279,10 +279,10 @@
             "7": 1.0,
             "7.5": null,
             "8": 2.0,
-            "8.5": 1.0,
+            "8.5": 2.0,
             "9": 2.0,
             "9.5": null,
-            "Total": 11.0
+            "Total": 12.0
         },
         {
             "name": "Boitata",
@@ -452,7 +452,7 @@
             "card_set": "Myths & Legends",
             "S": null,
             "10E": null,
-            "10": 1.0,
+            "10": null,
             "1": null,
             "1.5": null,
             "2": null,
@@ -471,7 +471,7 @@
             "8.5": null,
             "9": null,
             "9.5": 1.0,
-            "Total": 4.0
+            "Total": 3.0
         },
         {
             "name": "Queen of Hearts",
@@ -481,7 +481,7 @@
             "10E": null,
             "10": null,
             "1": null,
-            "1.5": null,
+            "1.5": 1.0,
             "2": null,
             "2.5": null,
             "3": null,
@@ -498,7 +498,7 @@
             "8.5": null,
             "9": 1.0,
             "9.5": 1.0,
-            "Total": 3.0
+            "Total": 4.0
         },
         {
             "name": "Stroke of Midnight",
@@ -572,14 +572,14 @@
             "5": null,
             "5.5": null,
             "6": null,
-            "6.5": 1.0,
+            "6.5": 2.0,
             "7": null,
             "7.5": null,
             "8": 4.0,
             "8.5": 1.0,
             "9": null,
             "9.5": null,
-            "Total": 6.0
+            "Total": 7.0
         },
         {
             "name": "Aladdin",
@@ -632,8 +632,8 @@
             "8": 2.0,
             "8.5": 2.0,
             "9": 2.0,
-            "9.5": null,
-            "Total": 14.0
+            "9.5": 2.0,
+            "Total": 16.0
         },
         {
             "name": "Bandersnatch",
@@ -657,10 +657,10 @@
             "7": 1.0,
             "7.5": 1.0,
             "8": null,
-            "8.5": null,
+            "8.5": 1.0,
             "9": 3.0,
             "9.5": 3.0,
-            "Total": 14.0
+            "Total": 15.0
         },
         {
             "name": "Banshee",
@@ -683,11 +683,11 @@
             "6.5": 1.0,
             "7": 1.0,
             "7.5": 4.0,
-            "8": null,
+            "8": 1.0,
             "8.5": 2.0,
             "9": 3.0,
             "9.5": 7.0,
-            "Total": 21.0
+            "Total": 22.0
         },
         {
             "name": "Big Bad Wolf",
@@ -708,13 +708,13 @@
             "5.5": null,
             "6": null,
             "6.5": 1.0,
-            "7": null,
+            "7": 1.0,
             "7.5": 1.0,
             "8": 3.0,
             "8.5": 2.0,
             "9": 4.0,
             "9.5": 3.0,
-            "Total": 17.0
+            "Total": 18.0
         },
         {
             "name": "Bigfoot",
@@ -735,13 +735,13 @@
             "5.5": 2.0,
             "6": null,
             "6.5": 1.0,
-            "7": 3.0,
+            "7": 5.0,
             "7.5": null,
             "8": 6.0,
             "8.5": 2.0,
-            "9": 2.0,
+            "9": 3.0,
             "9.5": 2.0,
-            "Total": 22.0
+            "Total": 25.0
         },
         {
             "name": "Black Knight",
@@ -749,7 +749,7 @@
             "card_set": "Myths & Legends",
             "S": null,
             "10E": null,
-            "10": null,
+            "10": 1.0,
             "1": null,
             "1.5": 1.0,
             "2": null,
@@ -766,9 +766,9 @@
             "7.5": 1.0,
             "8": 2.0,
             "8.5": 2.0,
-            "9": 3.0,
+            "9": 4.0,
             "9.5": 5.0,
-            "Total": 19.0
+            "Total": 21.0
         },
         {
             "name": "Bullseye",
@@ -793,9 +793,9 @@
             "7.5": 1.0,
             "8": 3.0,
             "8.5": null,
-            "9": 1.0,
-            "9.5": 3.0,
-            "Total": 12.0
+            "9": 2.0,
+            "9.5": 4.0,
+            "Total": 14.0
         },
         {
             "name": "Fairy Godmother",
@@ -818,11 +818,11 @@
             "6.5": null,
             "7": 1.0,
             "7.5": 2.0,
-            "8": 3.0,
+            "8": 4.0,
             "8.5": 4.0,
             "9": 3.0,
             "9.5": 6.0,
-            "Total": 28.0
+            "Total": 29.0
         },
         {
             "name": "Frog Prince",
@@ -1009,9 +1009,9 @@
             "7.5": 4.0,
             "8": 4.0,
             "8.5": 6.0,
-            "9": 7.0,
+            "9": 8.0,
             "9.5": 6.0,
-            "Total": 39.0
+            "Total": 40.0
         },
         {
             "name": "Legion of the Dead",
@@ -1024,7 +1024,7 @@
             "1.5": null,
             "2": null,
             "2.5": 1.0,
-            "3": null,
+            "3": 1.0,
             "3.5": null,
             "4": null,
             "4.5": null,
@@ -1038,7 +1038,7 @@
             "8.5": 1.0,
             "9": 4.0,
             "9.5": null,
-            "Total": 8.0
+            "Total": 9.0
         },
         {
             "name": "Little John",
@@ -1088,11 +1088,11 @@
             "6.5": null,
             "7": 1.0,
             "7.5": 1.0,
-            "8": null,
+            "8": 1.0,
             "8.5": null,
-            "9": 1.0,
+            "9": 2.0,
             "9.5": 2.0,
-            "Total": 6.0
+            "Total": 8.0
         },
         {
             "name": "Mothman",
@@ -1114,12 +1114,12 @@
             "6": 1.0,
             "6.5": null,
             "7": 2.0,
-            "7.5": 3.0,
+            "7.5": 4.0,
             "8": 5.0,
             "8.5": 4.0,
             "9": 3.0,
             "9.5": 3.0,
-            "Total": 23.0
+            "Total": 24.0
         },
         {
             "name": "Piglet",
@@ -1196,11 +1196,11 @@
             "6.5": 1.0,
             "7": 2.0,
             "7.5": null,
-            "8": 2.0,
+            "8": 4.0,
             "8.5": 5.0,
             "9": 1.0,
             "9.5": 1.0,
-            "Total": 15.0
+            "Total": 17.0
         },
         {
             "name": "Roo",
@@ -1224,10 +1224,10 @@
             "7": 2.0,
             "7.5": 1.0,
             "8": 3.0,
-            "8.5": 3.0,
+            "8.5": 4.0,
             "9": 2.0,
             "9.5": 5.0,
-            "Total": 22.0
+            "Total": 23.0
         },
         {
             "name": "Sandman",
@@ -1262,7 +1262,7 @@
             "card_set": "Myths & Legends",
             "S": null,
             "10E": null,
-            "10": null,
+            "10": 1.0,
             "1": null,
             "1.5": null,
             "2": null,
@@ -1275,13 +1275,13 @@
             "5.5": null,
             "6": 3.0,
             "6.5": null,
-            "7": 2.0,
+            "7": 4.0,
             "7.5": 2.0,
             "8": 3.0,
             "8.5": 4.0,
             "9": 5.0,
             "9.5": 3.0,
-            "Total": 23.0
+            "Total": 26.0
         },
         {
             "name": "Shield Maiden",
@@ -1296,19 +1296,19 @@
             "2.5": null,
             "3": null,
             "3.5": null,
-            "4": null,
+            "4": 1.0,
             "4.5": null,
             "5": 1.0,
             "5.5": null,
             "6": 1.0,
             "6.5": 1.0,
             "7": null,
-            "7.5": 1.0,
+            "7.5": 2.0,
             "8": null,
-            "8.5": 5.0,
-            "9": 1.0,
+            "8.5": 6.0,
+            "9": 2.0,
             "9.5": null,
-            "Total": 10.0
+            "Total": 14.0
         },
         {
             "name": "Three Blind Mice",
@@ -4652,21 +4652,6 @@
             "name_color": "FFD400"
         },
         {
-            "name": "King Arthur",
-            "card_set": "Myths & Legends",
-            "card_number": "199",
-            "rarity": "Prestige III",
-            "grade": "9",
-            "hash_id": "515262354462022774",
-            "classid": "9292824847",
-            "quantity": 1,
-            "tradable": true,
-            "marketable": true,
-            "market_hash_name": "King Arthur | Myths & Legends | #199 | Prestige III_unique",
-            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8ER8b9QdUzj0jBRrJzt2ISMbJUIrJbipnnKKK",
-            "name_color": "FFD400"
-        },
-        {
             "name": "Piglet",
             "card_set": "Myths & Legends",
             "card_number": "067",
@@ -4740,21 +4725,6 @@
             "market_hash_name": "Trash for Treasure | Myths & Legends | #060 | Prestige II_unique",
             "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8EBgQ9RlVzj0jBRrJz92ISMbJUIrJbqGkwhP-",
             "name_color": "FF2D6B"
-        },
-        {
-            "name": "Dorothy",
-            "card_set": "Myths & Legends",
-            "card_number": "203",
-            "rarity": "Prestige III",
-            "grade": "9",
-            "hash_id": "515262354462151796",
-            "classid": "9292824858",
-            "quantity": 1,
-            "tradable": true,
-            "marketable": true,
-            "market_hash_name": "Dorothy | Myths & Legends | #203 | Prestige III_unique",
-            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8ERga9QdUzj0jBRrJzt2ISMbJUIrJbhw8N4Eb",
-            "name_color": "FFD400"
         },
         {
             "name": "Scarecrow",
@@ -8387,21 +8357,6 @@
             "name_color": "FF7AA5"
         },
         {
-            "name": "Dracula",
-            "card_set": "Myths & Legends",
-            "card_number": "209",
-            "rarity": "Prestige III",
-            "grade": "8",
-            "hash_id": "785479042571099791",
-            "classid": "9304875296",
-            "quantity": 1,
-            "tradable": true,
-            "marketable": true,
-            "market_hash_name": "Dracula | Myths & Legends | #209 | Prestige III_unique",
-            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8EB8R9QdUzj0jBRrJzt2ISMbJUIrJbnyzuwqT",
-            "name_color": "FFD400"
-        },
-        {
             "name": "Dorothy",
             "card_set": "Myths & Legends",
             "card_number": "203",
@@ -9330,21 +9285,6 @@
             "market_hash_name": "Fairy Godmother | Myths & Legends | #015 | Prestige I_unique",
             "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8ERwa9QdVzj0jBRrJzN2ISMbJUIrJbk98tDt2",
             "name_color": "FF7AA5"
-        },
-        {
-            "name": "Mummy",
-            "card_set": "Myths & Legends",
-            "card_number": "018",
-            "rarity": "Prestige II",
-            "grade": "10",
-            "hash_id": "785479042571934880",
-            "classid": "9306592683",
-            "quantity": 1,
-            "tradable": true,
-            "marketable": true,
-            "market_hash_name": "Mummy | Myths & Legends | #018 | Prestige II_unique",
-            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8ER0Y9QdVzj0jBRrJz92ISMbJUIrJbrKxYrrj",
-            "name_color": "FF2D6B"
         },
         {
             "name": "Roo",
@@ -10412,21 +10352,6 @@
             "name_color": "FF7AA5"
         },
         {
-            "name": "Van Helsing",
-            "card_set": "Myths & Legends",
-            "card_number": "213",
-            "rarity": "Prestige III",
-            "grade": "9",
-            "hash_id": "785479042572904208",
-            "classid": "9308929380",
-            "quantity": 1,
-            "tradable": true,
-            "marketable": true,
-            "market_hash_name": "Van Helsing | Myths & Legends | #213 | Prestige III_unique",
-            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8Eh8d9QdUzj0jBRrJzt2ISMbJUIrJbl8Qj98X",
-            "name_color": "FFD400"
-        },
-        {
             "name": "Humpty",
             "card_set": "Myths & Legends",
             "card_number": "034",
@@ -10859,6 +10784,471 @@
             "marketable": false,
             "market_hash_name": "Beauty | Myths & Legends | #178 | Prestige II_unique",
             "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8EBka9QdVzj0jBRrJz92ISMbJUIrJbhQLbGRe",
+            "name_color": "FF2D6B"
+        },
+        {
+            "name": "Black Knight",
+            "card_set": "Myths & Legends",
+            "card_number": "005",
+            "rarity": "Prestige I",
+            "grade": "10",
+            "hash_id": "328363960464467110",
+            "classid": "9312292926",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Black Knight | Myths & Legends | #005 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8ER4f9QdVzj0jBRrJzN2ISMbJUIrJbulm0zRu",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Banshee",
+            "card_set": "Myths & Legends",
+            "card_number": "097",
+            "rarity": "Prestige I",
+            "grade": "8",
+            "hash_id": "506255521736604301",
+            "classid": "9293127284",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Banshee | Myths & Legends | #097 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8ERwQ9QdVzj0jBRrJzN2ISMbJUIrJbuKT02YK",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Baby Bear",
+            "card_set": "Myths & Legends",
+            "card_number": "172",
+            "rarity": "Prestige I",
+            "grade": "9.5",
+            "hash_id": "493870256207794972",
+            "classid": "9312292927",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Baby Bear | Myths & Legends | #172 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8EBoe9QdVzj0jBRrJzN2ISMbJUIrJbvMG56cV",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Black Knight",
+            "card_set": "Myths & Legends",
+            "card_number": "005",
+            "rarity": "Prestige I",
+            "grade": "9",
+            "hash_id": "504003721925627855",
+            "classid": "9307757439",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Black Knight | Myths & Legends | #005 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8ER4f9QdVzj0jBRrJzN2ISMbJUIrJbulm0zRu",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Bigfoot",
+            "card_set": "Myths & Legends",
+            "card_number": "077",
+            "rarity": "Prestige I",
+            "grade": "9",
+            "hash_id": "499499755745115762",
+            "classid": "9307757441",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Bigfoot | Myths & Legends | #077 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8ExsR9QdVzj0jBRrJzN2ISMbJUIrJbrdhS3PD",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Bullseye",
+            "card_set": "Myths & Legends",
+            "card_number": "008",
+            "rarity": "Prestige I",
+            "grade": "9",
+            "hash_id": "499499755746323532",
+            "classid": "9307757436",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Bullseye | Myths & Legends | #008 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8ER8a9RlVzj0jBRrJzN2ISMbJUIrJbjJU9Rrw",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Baby Bear",
+            "card_set": "Myths & Legends",
+            "card_number": "172",
+            "rarity": "Prestige I",
+            "grade": "9.5",
+            "hash_id": "493869988449684468",
+            "classid": "9312292928",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Baby Bear | Myths & Legends | #172 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8EBoe9QdVzj0jBRrJzN2ISMbJUIrJbvMG56cV",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Roo",
+            "card_set": "Myths & Legends",
+            "card_number": "037",
+            "rarity": "Prestige I",
+            "grade": "8.5",
+            "hash_id": "516388254327300067",
+            "classid": "9293127290",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Roo | Myths & Legends | #037 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8EB4a9QdVzj0jBRrJzN2ISMbJUIrJbj7uLDsN",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Shield Maiden",
+            "card_set": "Myths & Legends",
+            "card_number": "013",
+            "rarity": "Prestige I",
+            "grade": "4",
+            "hash_id": "501751287790783159",
+            "classid": "9312292929",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Shield Maiden | Myths & Legends | #013 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8ER8R9QdVzj0jBRrJzN2ISMbJUIrJbpJMBbSD",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Shield Maiden",
+            "card_set": "Myths & Legends",
+            "card_number": "013",
+            "rarity": "Prestige I",
+            "grade": "7.5",
+            "hash_id": "501751287790729183",
+            "classid": "9312292930",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Shield Maiden | Myths & Legends | #013 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8ER8R9QdVzj0jBRrJzN2ISMbJUIrJbpJMBbSD",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Marian",
+            "card_set": "Myths & Legends",
+            "card_number": "030",
+            "rarity": "Prestige I",
+            "grade": "8",
+            "hash_id": "417310053105528567",
+            "classid": "9312292931",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Marian | Myths & Legends | #030 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8ERgR9QdVzj0jBRrJzN2ISMbJUIrJbuaVhzQQ",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Bullseye",
+            "card_set": "Myths & Legends",
+            "card_number": "008",
+            "rarity": "Prestige I",
+            "grade": "9.5",
+            "hash_id": "406050773965181181",
+            "classid": "9312292932",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Bullseye | Myths & Legends | #008 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8ER8a9RlVzj0jBRrJzN2ISMbJUIrJbjJU9Rrw",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Wicked Stepmother",
+            "card_set": "Myths & Legends",
+            "card_number": "210",
+            "rarity": "Prestige II",
+            "grade": "6.5",
+            "hash_id": "498373855813297137",
+            "classid": "9312292934",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Wicked Stepmother | Myths & Legends | #210 | Prestige II_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8EBkc9QdUzj0jBRrJz92ISMbJUIrJboBkQmaJ",
+            "name_color": "FF2D6B"
+        },
+        {
+            "name": "Bigfoot",
+            "card_set": "Myths & Legends",
+            "card_number": "077",
+            "rarity": "Prestige I",
+            "grade": "7",
+            "hash_id": "279950264472081664",
+            "classid": "9312292935",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Bigfoot | Myths & Legends | #077 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8ExsR9QdVzj0jBRrJzN2ISMbJUIrJbrdhS3PD",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Legion of the Dead",
+            "card_set": "Myths & Legends",
+            "card_number": "200",
+            "rarity": "Prestige I",
+            "grade": "3",
+            "hash_id": "565928560738689966",
+            "classid": "9312292936",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Legion of the Dead | Myths & Legends | #200 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8ERob9RlUzj0jBRrJzN2ISMbJUIrJbooICGuu",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Marian",
+            "card_set": "Myths & Legends",
+            "card_number": "030",
+            "rarity": "Prestige I",
+            "grade": "9",
+            "hash_id": "506255521737204491",
+            "classid": "9292512503",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Marian | Myths & Legends | #030 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8ERgR9QdVzj0jBRrJzN2ISMbJUIrJbuaVhzQQ",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Shield Maiden",
+            "card_set": "Myths & Legends",
+            "card_number": "013",
+            "rarity": "Prestige I",
+            "grade": "9",
+            "hash_id": "452212421971274667",
+            "classid": "9312292939",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Shield Maiden | Myths & Legends | #013 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8ER8R9QdVzj0jBRrJzN2ISMbJUIrJbpJMBbSD",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Beauty",
+            "card_set": "Myths & Legends",
+            "card_number": "178",
+            "rarity": "Prestige II",
+            "grade": "8.5",
+            "hash_id": "452212950217895869",
+            "classid": "9312292941",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Beauty | Myths & Legends | #178 | Prestige II_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8EBka9QdVzj0jBRrJz92ISMbJUIrJbhQLbGRe",
+            "name_color": "FF2D6B"
+        },
+        {
+            "name": "Scarecrow",
+            "card_set": "Myths & Legends",
+            "card_number": "052",
+            "rarity": "Prestige I",
+            "grade": "7",
+            "hash_id": "519765686300295844",
+            "classid": "9312292942",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Scarecrow | Myths & Legends | #052 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8EBsc9QdVzj0jBRrJzN2ISMbJUIrJbpnbAFLc",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Kanga",
+            "card_set": "Myths & Legends",
+            "card_number": "108",
+            "rarity": "Prestige I",
+            "grade": "9",
+            "hash_id": "279950264473096792",
+            "classid": "9312292943",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Kanga | Myths & Legends | #108 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8EB4Y9QdVzj0jBRrJzN2ISMbJUIrJbmGFPS06",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Bandersnatch",
+            "card_set": "Myths & Legends",
+            "card_number": "159",
+            "rarity": "Prestige I",
+            "grade": "8.5",
+            "hash_id": "785479322643301237",
+            "classid": "9312292945",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": true,
+            "market_hash_name": "Bandersnatch | Myths & Legends | #159 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8ER4Q9QdVzj0jBRrJzN2ISMbJUIrJbj6Fun0Y",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Reinforcements",
+            "card_set": "Myths & Legends",
+            "card_number": "009",
+            "rarity": "Prestige I",
+            "grade": "8",
+            "hash_id": "194381871554085090",
+            "classid": "9312292946",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Reinforcements | Myths & Legends | #009 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8ER8d9RlVzj0jBRrJzN2ISMbJUIrJbn-EDtNV",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Big Bad Wolf",
+            "card_set": "Myths & Legends",
+            "card_number": "014",
+            "rarity": "Prestige I",
+            "grade": "7",
+            "hash_id": "194381871554036328",
+            "classid": "9312292947",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Big Bad Wolf | Myths & Legends | #014 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8ERwY9QdVzj0jBRrJzN2ISMbJUIrJbiWgRWkB",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Shield Maiden",
+            "card_set": "Myths & Legends",
+            "card_number": "013",
+            "rarity": "Prestige I",
+            "grade": "8.5",
+            "hash_id": "194381871554019040",
+            "classid": "9312292948",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Shield Maiden | Myths & Legends | #013 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8ER8R9QdVzj0jBRrJzN2ISMbJUIrJbpJMBbSD",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Scarecrow",
+            "card_set": "Myths & Legends",
+            "card_number": "052",
+            "rarity": "Prestige I",
+            "grade": "7",
+            "hash_id": "194381871555144461",
+            "classid": "9312292949",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Scarecrow | Myths & Legends | #052 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8EBsc9QdVzj0jBRrJzN2ISMbJUIrJbpnbAFLc",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Mothman",
+            "card_set": "Myths & Legends",
+            "card_number": "079",
+            "rarity": "Prestige I",
+            "grade": "7.5",
+            "hash_id": "194381871555085441",
+            "classid": "9312292950",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Mothman | Myths & Legends | #079 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8Exga9QdVzj0jBRrJzN2ISMbJUIrJblkf-NiO",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Reinforcements",
+            "card_set": "Myths & Legends",
+            "card_number": "009",
+            "rarity": "Prestige I",
+            "grade": "8",
+            "hash_id": "194381871554220424",
+            "classid": "9312292951",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Reinforcements | Myths & Legends | #009 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8ER8d9RlVzj0jBRrJzN2ISMbJUIrJbn-EDtNV",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Bigfoot",
+            "card_set": "Myths & Legends",
+            "card_number": "077",
+            "rarity": "Prestige I",
+            "grade": "7",
+            "hash_id": "194381871555189499",
+            "classid": "9312356459",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": false,
+            "market_hash_name": "Bigfoot | Myths & Legends | #077 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8ExsR9QdVzj0jBRrJzN2ISMbJUIrJbrdhS3PD",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Scarecrow",
+            "card_set": "Myths & Legends",
+            "card_number": "052",
+            "rarity": "Prestige I",
+            "grade": "10",
+            "hash_id": "785479322643350493",
+            "classid": "9312356460",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": true,
+            "market_hash_name": "Scarecrow | Myths & Legends | #052 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8EBsc9QdVzj0jBRrJzN2ISMbJUIrJbpnbAFLc",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Fairy Godmother",
+            "card_set": "Myths & Legends",
+            "card_number": "015",
+            "rarity": "Prestige I",
+            "grade": "8",
+            "hash_id": "785479322643374896",
+            "classid": "9312406408",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": true,
+            "market_hash_name": "Fairy Godmother | Myths & Legends | #015 | Prestige I_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8ERwa9QdVzj0jBRrJzN2ISMbJUIrJbk98tDt2",
+            "name_color": "FF7AA5"
+        },
+        {
+            "name": "Queen of Hearts",
+            "card_set": "Myths & Legends",
+            "card_number": "211",
+            "rarity": "Prestige II",
+            "grade": "1.5",
+            "hash_id": "785479322643375032",
+            "classid": "9312406409",
+            "quantity": 1,
+            "tradable": true,
+            "marketable": true,
+            "market_hash_name": "Queen of Hearts | Myths & Legends | #211 | Prestige II_unique",
+            "image": "https://community.steamstatic.com/economy/image/B3KZEgcCLTGQoM394qcZuax41kcfgphw3j6fl3kML1zcHNg8EBkf9QdUzj0jBRrJz92ISMbJUIrJbgYBAl4w",
             "name_color": "FF2D6B"
         }
     ]
