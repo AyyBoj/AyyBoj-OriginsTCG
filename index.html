@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101116">
+    <title> @AyyBoj OriginsTCG</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="brand">
+                <div class="brand-mark">$</div>
+                <div>
+                    <h2>@AyyBoj Trade Binder</h2>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <button class="nav-button active" data-view="matrix">
+                    Card Availability Matrix
+                </button>
+                <button class="nav-button" data-view="browser">
+                    Individual Card Browse
+                </button>
+                <button class="nav-button" data-view="wishlist">
+                    Card Wishlist
+                </button>
+            </nav>
+            <div class="header-status">
+                <span class="status-indicator"></span>
+                <span id="data-status">Loading collection...</span>
+            </div>
+        </div>
+    </header>
+    <main class="page-container">
+        <section class="intro-section">
+            <div>
+                <b class="eyebrow">ALL CARDS LISTED ARE AVAILABLE FOR TRADE</b>
+                <h2>Origins TCG Steam Trading Cards</h2>
+                <p class="intro-description">
+                    Boj has been busy grinding Premium Points like an orangutan.
+                    This site shows all the cards he has for trade!
+                </p>
+                <em class="intro-description">
+                    Please feel welcome to reach out to @AyyBoj on Discord or X.com for any trades or additional info
+                </em>
+            </div>
+            <div class="updated-container">
+                <span class="eyebrow">LAST UPDATED</span>
+                <strong id="last-updated">--</strong>
+            </div>
+        </section>
+        <section class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-label">TOTAL CARDS</span>
+                <strong id="stat-total">--</strong>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">UNIQUE NAMES</span>
+                <strong id="stat-names">--</strong>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">RARITIES</span>
+                <strong id="stat-rarities">--</strong>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">CARD SETS</span>
+                <strong id="stat-sets">--</strong>
+            </div>
+        </section>
+        <section id="matrix-view" class="content-view active">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">COLLECTION OVERVIEW</p>
+                    <h2>Collection Matrix</h2>
+                    <p class="section-description">
+                        Select any quantity value from the grid below to view the corresponding cards.
+                    </p>
+                </div>
+                <div class="matrix-count" id="matrix-count">
+                    0 entries
+                </div>
+            </div>
+            <div class="matrix-scroll-top" id="matrix-scroll-top">
+                <div id="matrix-scroll-top-inner"></div>
+            </div>
+            <div class="table-container">
+                <table class="matrix-table">
+                    <thead id="matrix-head"></thead>
+                    <tbody id="matrix-body"></tbody>
+                </table>
+            </div>
+        </section>
+        <section id="browser-view" class="content-view">
+            <div class="section-heading">
+                <div>
+                    <h1>Individual Card Browser</h1>
+                    <p class="section-description">
+                        Search, filter, and inspect individual cards.
+                        Each card has an ID that can be copied and pasted into the Origins TCG Marketplace UI.
+                    </p>
+                </div>
+                <div class="browser-count" id="browser-count">
+                    0 cards
+                </div>
+            </div>
+            <div class="filter-panel">
+                <div class="filter-search">
+                    <label for="search-input">SEARCH COLLECTION</label>
+                    <input
+                        type="search"
+                        id="search-input"
+                        placeholder="Card name or hash ID..."
+                    >
+                </div>
+                <div class="filter-group">
+                    <label for="grade-filter">GRADE</label>
+                    <select id="grade-filter">
+                        <option value="">All Grades</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="rarity-filter">RARITY</label>
+                    <select id="rarity-filter">
+                        <option value="">All Rarities</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="set-filter">CARD SET</label>
+                    <select id="set-filter">
+                        <option value="">All Sets</option>
+                    </select>
+                </div>
+                <button id="reset-filters" class="secondary-button">
+                    Reset
+                </button>
+            </div>
+            <div class="browser-toolbar">
+                <span id="active-filters">Showing all cards</span>
+                <div class="sort-control">
+                    <label for="sort-select">SORT BY</label>
+                    <select id="sort-select">
+                        <option value="name">Name</option>
+                        <option value="grade">Grade</option>
+                        <option value="rarity">Rarity</option>
+                        <option value="quantity">Quantity</option>
+                        <option value="set">Card Set</option>
+                    </select>
+                </div>
+            </div>
+            <div id="card-grid" class="card-grid"></div>
+            <div id="empty-state" class="empty-state hidden">
+                <h3>No cards found</h3>
+                <p>Try changing your search or filter selections.</p>
+            </div>
+        </section>
+        <section id="wishlist-view" class="content-view">
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">PERSONAL TRACKER</p>
+            <h2>Card Wishlist</h2>
+            <em class="section-description">
+                These are the cards that AyyBoj is currently looking for.
+            </em>
+        </div>
+        <div class="browser-count" id="wishlist-count">
+            0 cards
+        </div>
+    </div>
+
+    <div class="table-container">
+        <table class="matrix-table wishlist-table">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Rarity</th>
+                    <th>Card Set</th>
+                    <th>Grade</th>
+                </tr>
+            </thead>
+            <tbody id="wishlist-body"></tbody>
+        </table>
+    </div>
+
+    <div id="wishlist-empty" class="empty-state hidden">
+        <h3>Your wishlist is empty</h3>
+        <p>Add cards to data/wishlist.json to start tracking them.</p>
+    </div>
+</section>
+        <div id="error-message" class="error-message hidden"></div>
+    </main>
+    <footer class="site-footer">
+        <span>STEAM ORIGINS COLLECTION</span>
+        <span>PERSONAL INVENTORY DATABASE</span>
+    </footer>
+</body>
+</html>
