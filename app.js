@@ -57,9 +57,20 @@ function getCards() {
         : [];
 }
 function getMatrix() {
-    return Array.isArray(collectionData.matrix)
-        ? collectionData.matrix
-        : [];
+    const rows = new Map();
+    getCards().forEach(card => {
+        const { name, rarity, card_set } = card;
+        const key = JSON.stringify([name, rarity, card_set]);
+        if (!rows.has(key)) {
+            rows.set(key, { name, rarity, card_set, Total: 0 });
+        }
+        const row = rows.get(key);
+        row[card.grade] = (row[card.grade] || 0) + getQuantity(card);
+        row.Total += getQuantity(card);
+    });
+    return [...rows.values()].sort((a, b) =>
+        collator.compare(b.rarity || "", a.rarity || "") ||
+        collator.compare(a.name || "", b.name || ""));
 }
 function getQuantity(card) {
     return Number(card.quantity || 0);
