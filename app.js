@@ -63,7 +63,7 @@ function getQuantity(card) {
 async function loadCollection() {
     try {
         const response = await fetch(DATA_URL, {
-            cache: "no-store"
+            cache: "default"
         });
         if (!response.ok) {
             throw new Error(
@@ -88,11 +88,11 @@ function initializeWebsite() {
     renderStatistics();
     renderLastUpdated();
     populateFilters();
-    renderMatrix();
-    renderCards();
     setupNavigation();
     setupFilters();
+    renderCards();
     loadWishlist();
+    switchView("browser")
 }
 function renderStatistics() {
     const summary = collectionData.summary || {};
@@ -120,7 +120,7 @@ function renderLastUpdated() {
 async function loadWishlist() {
     try {
         const response = await fetch(WISHLIST_URL, {
-            cache: "no-store"
+            cache: "default"
         });
         if (!response.ok) {
             throw new Error(
@@ -174,12 +174,20 @@ function setupNavigation() {
 }
 function switchView(view) {
     currentView = view;
-    elements.matrixView.classList.toggle("active",view === "matrix");
-    elements.browserView.classList.toggle("active",view === "browser");
-    elements.wishlistView.classList.toggle("active",view === "wishlist");
-    document.querySelectorAll(".nav-button").forEach(button => {button.classList.toggle("active",
-            button.dataset.view === view);});
-    window.scrollTo({top: 0,behavior: "smooth"});
+    elements.matrixView.classList.toggle("active", view === "matrix");
+    elements.browserView.classList.toggle("active", view === "browser");
+    elements.wishlistView.classList.toggle("active", view === "wishlist");
+    document.querySelectorAll(".nav-button").forEach(button => {
+        button.classList.toggle(
+            "active",
+            button.dataset.view === view
+        );
+    });
+    if (view === "matrix" && !elements.matrixBody.dataset.rendered) {
+        renderMatrix();
+        elements.matrixBody.dataset.rendered = "true";
+    }
+    window.scrollTo({ top: 0, behavior: "smooth" });
 }
 function populateFilters() {
     const filters = collectionData.filters || {};
