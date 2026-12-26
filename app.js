@@ -2,7 +2,11 @@ const DATA_URL = "data/cards.json";
 const WISHLIST_URL = "data/wishlist.json"
 let wishlistData = [];
 let collectionData = null;
-let currentView = "matrix";
+let currentView = "browser";
+const BATCH_SIZE = 48;
+let visibleCards = [];
+let renderedCount = 0;
+const collator = new Intl.Collator();
 const elements = {
     dataStatus: document.getElementById("data-status"),
     lastUpdated: document.getElementById("last-updated"),
@@ -62,25 +66,20 @@ function getQuantity(card) {
 }
 async function loadCollection() {
     try {
-        console.time("Collection fetch");
         const response = await fetch(DATA_URL, {
             cache: "default"
         });
-        console.timeEnd("Collection fetch");
         if (!response.ok) {
             throw new Error(
                 `Unable to load cards.json (${response.status})`
             );
         }
-        console.time("JSON parsing");
         collectionData = await response.json();
-        console.timeEnd("JSON parsing");
         if (!Array.isArray(collectionData.cards)) {
             throw new Error("The JSON file does not contain a cards array.");
         }
-        console.time("Website initialization");
+        prepareCards();
         initializeWebsite();
-        console.timeEnd("Website initialization");
         elements.dataStatus.textContent = "Collection loaded";
     } catch (error) {
         console.error(error);
@@ -90,16 +89,22 @@ async function loadCollection() {
         elements.errorMessage.classList.remove("hidden");
     }
 }
+function prepareCards() {
+    const ranks = new Map(getGradeOrder().map((grade, i) => [grade, i]));
+    getCards().forEach(card => {
+        card.searchText =
+            `${card.name || ""}\n${card.hash_id || ""}`.toLowerCase();
+        card.gradeRank = ranks.get(card.grade) ?? -1;
+    });
+}
 function initializeWebsite() {
     renderStatistics();
     renderLastUpdated();
     populateFilters();
     setupNavigation();
     setupFilters();
-    console.time("Render cards");
     renderCards();
-    console.timeEnd("Render cards");
-    // loadWishlist();
+    loadWishlist();
     switchView("browser")
 }
 function renderStatistics() {
@@ -229,12 +234,6 @@ function setupMatrixScrolling() {
     function updateScrollWidth() {
         const tableWidth = matrixTable.scrollWidth;
         topInner.style.width = `${tableWidth}px`;
-        console.log({
-            tableWidth,
-            topContainerWidth: topScroll.clientWidth,
-            bottomContainerWidth: bottomScroll.clientWidth,
-            bottomScrollWidth: bottomScroll.scrollWidth
-        });
     }
     updateScrollWidth();
     topScroll.onscroll = () => {
@@ -309,7 +308,11 @@ elements.matrixBody.addEventListener("click", event => {
     switchView("browser");
 });
 function setupFilters() {
-    elements.search.addEventListener("input", renderCards);
+    let searchTimer;
+    elements.search.addEventListener("input", () => {
+        clearTimeout(searchTimer);
+        searchTimer = setTimeout(renderCards, 150);
+    });
     elements.grade.addEventListener("change", renderCards);
     elements.rarity.addEventListener("change", renderCards);
     elements.set.addEventListener("change", renderCards);
@@ -326,70 +329,66 @@ function resetFilters() {
     renderCards();
 }
 function getFilteredCards() {
-    const search = elements.search.value
-        .trim()
-        .toLowerCase();
+    const search = elements.search.value.trim().toLowerCase();
     const grade = elements.grade.value;
     const rarity = elements.rarity.value;
     const cardSet = elements.set.value;
-    let cards = getCards().filter(card => {
-        const name = String(card.name || "").toLowerCase();
-        const hash = String(card.hash_id || "").toLowerCase();
-        const matchesSearch =
-            !search ||
-            name.includes(search) ||
-            hash.includes(search);
-        const matchesGrade =
-            !grade || card.grade === grade;
-        const matchesRarity =
-            !rarity || card.rarity === rarity;
-        const matchesSet =
-            !cardSet || card.card_set === cardSet;
-        return (
-            matchesSearch &&
-            matchesGrade &&
-            matchesRarity &&
-            matchesSet
-        );
-    });
+    const cards = getCards().filter(card =>
+        (!grade || card.grade === grade) &&
+        (!rarity || card.rarity === rarity) &&
+        (!cardSet || card.card_set === cardSet) &&
+        (!search || card.searchText.includes(search))
+    );
     return sortCards(cards);
 }
+const compareText = key => (a, b) =>
+    collator.compare(a[key] || "", b[key] || "");
+const SORTERS = {
+    name: compareText("name"),
+    rarity: compareText("rarity"),
+    set: compareText("card_set"),
+    grade: (a, b) => a.gradeRank - b.gradeRank,
+    quantity: (a, b) => getQuantity(b) - getQuantity(a)
+};
 function sortCards(cards) {
-    const sort = elements.sort.value;
-    const gradeOrder = getGradeOrder();
-    return [...cards].sort((a, b) => {
-        switch (sort) {
-            case "grade":
-                return gradeOrder.indexOf(a.grade) -
-                    gradeOrder.indexOf(b.grade);
-            case "rarity":
-                return String(a.rarity || "")
-                    .localeCompare(String(b.rarity || ""));
-            case "quantity":
-                return getQuantity(b) - getQuantity(a);
-            case "set":
-                return String(a.card_set || "")
-                    .localeCompare(String(b.card_set || ""));
-            case "name":
-            default:
-                return String(a.name || "")
-                    .localeCompare(String(b.name || ""));
-        }
-    });
+    return cards.sort(SORTERS[elements.sort.value] || SORTERS.name);
 }
 function renderCards() {
-    const cards = getFilteredCards();
+    visibleCards = getFilteredCards();
+    renderedCount = 0;
     elements.browserCount.textContent =
-        `${formatNumber(cards.length)} cards`;
+        `${formatNumber(visibleCards.length)} cards`;
     elements.activeFilters.textContent =
         getActiveFilterDescription();
     elements.emptyState.classList.toggle(
         "hidden",
-        cards.length > 0
+        visibleCards.length > 0
     );
-    elements.cardGrid.innerHTML = cards
-        .map(renderCard)
-        .join("");
+    elements.cardGrid.innerHTML = "";
+    renderNextBatch();
+}
+const sentinel = document.createElement("div");
+sentinel.style.height = "1px";
+elements.cardGrid.after(sentinel);
+const batchObserver = new IntersectionObserver(
+    entries => {
+        if (entries.some(entry => entry.isIntersecting)) {
+            renderNextBatch();
+        }
+    },
+    { rootMargin: "600px" }
+);
+function renderNextBatch() {
+    const batch = visibleCards.slice(renderedCount, renderedCount + BATCH_SIZE);
+    elements.cardGrid.insertAdjacentHTML(
+        "beforeend",
+        batch.map(renderCard).join("")
+    );
+    renderedCount += batch.length;
+    batchObserver.unobserve(sentinel);
+    if (renderedCount < visibleCards.length) {
+        batchObserver.observe(sentinel);
+    }
 }
 function getActiveFilterDescription() {
     const filters = [];
@@ -422,6 +421,7 @@ function renderCard(card) {
                 src="${escapeHTML(card.image)}"
                 alt="${name}"
                 loading="lazy"
+                decoding="async"
                 onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
             >
             <span class="artwork-placeholder" style="display:none">
@@ -491,6 +491,4 @@ elements.cardGrid.addEventListener("click", async event => {
         }, 1200);
     }
 });
-console.time("Script execution");
 loadCollection();
-console.timeEnd("Script execution");
