@@ -416,12 +416,7 @@ function renderCard(card) {
     const rarity = escapeHTML(card.rarity);
     const hash = escapeHTML(card.hash_id);
     const quantity = formatNumber(card.quantity);
-    const image = `
-        <span class="artwork-placeholder">
-            Artwork disabled for testing
-        </span>
-        `;
-    /*const image = card.image
+    const image = card.image
         ? `
             <img
                 src="${escapeHTML(card.image)}"
@@ -438,7 +433,6 @@ function renderCard(card) {
                 Artwork unavailable
             </span>
         `;
-    */
     return `
         <article class="card-item">
             <div class="card-artwork">
