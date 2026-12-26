@@ -70,11 +70,15 @@ async function loadCollection() {
                 `Unable to load cards.json (${response.status})`
             );
         }
+        console.time("JSON parsing");
         collectionData = await response.json();
+        console.timeEnd("JSON parsing");
         if (!Array.isArray(collectionData.cards)) {
             throw new Error("The JSON file does not contain a cards array.");
         }
+        console.time("Website initialization");
         initializeWebsite();
+        console.timeEnd("Website initialization");
         elements.dataStatus.textContent = "Collection loaded";
     } catch (error) {
         console.error(error);
@@ -90,7 +94,9 @@ function initializeWebsite() {
     populateFilters();
     setupNavigation();
     setupFilters();
+    console.time("Render cards");
     renderCards();
+    console.timeEnd("Render cards");
     // loadWishlist();
     switchView("browser")
 }
