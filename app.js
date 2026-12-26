@@ -65,8 +65,8 @@ async function loadCollection() {
         console.time("Collection fetch");
         const response = await fetch(DATA_URL, {
             cache: "default"
-        console.timeEnd("Collection fetch");
         });
+        console.timeEnd("Collection fetch");
         if (!response.ok) {
             throw new Error(
                 `Unable to load cards.json (${response.status})`
