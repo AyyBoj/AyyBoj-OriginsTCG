@@ -91,7 +91,7 @@ function initializeWebsite() {
     setupNavigation();
     setupFilters();
     renderCards();
-    loadWishlist();
+    // loadWishlist();
     switchView("browser")
 }
 function renderStatistics() {
