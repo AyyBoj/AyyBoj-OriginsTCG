@@ -93,6 +93,7 @@ function initializeWebsite() {
     setupNavigation();
     setupFilters();
     loadWishlist();
+    switchView("browser")
 }
 function renderStatistics() {
     const summary = collectionData.summary || {};
