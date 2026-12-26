@@ -825,3 +825,17 @@ button {
 .wishlist-table td {
     text-align: left;
 }
+/* Hash List */
+.hash-list {
+    max-height: 140px;
+    overflow-y: auto;
+    padding-right: 10px;
+    margin-bottom: 1px
+    scrollbar-gutter: stable;
+    scrollbar-width: thin;
+
+}
+/* Hash List Displace Button */
+.hash-list .card-hash{
+    padding-bottom: 11px;
+}

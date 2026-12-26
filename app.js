@@ -5,6 +5,7 @@ let collectionData = null;
 let currentView = "browser";
 const BATCH_SIZE = 48;
 let visibleCards = [];
+let cardStacks = [];
 let renderedCount = 0;
 const collator = new Intl.Collator();
 const elements = {
@@ -102,10 +103,29 @@ async function loadCollection() {
 }
 function prepareCards() {
     const ranks = new Map(getGradeOrder().map((grade, i) => [grade, i]));
+    const stacks = new Map();
     getCards().forEach(card => {
-        card.searchText =
-            `${card.name || ""}\n${card.hash_id || ""}`.toLowerCase();
-        card.gradeRank = ranks.get(card.grade) ?? -1;
+        const key = JSON.stringify([card.name, card.card_set,
+            card.card_number, card.rarity, card.grade]);
+        let stack = stacks.get(key);
+        if (!stack) {
+            stack = {
+                ...card,
+                quantity: 0,
+                hashes: [],
+                gradeRank: ranks.get(card.grade) ?? -1
+            };
+            stacks.set(key, stack);
+        }
+        stack.quantity += getQuantity(card);
+        if (card.hash_id) {
+            stack.hashes.push(String(card.hash_id));
+        }
+    });
+    cardStacks = [...stacks.values()];
+    cardStacks.forEach(stack => {
+        stack.searchText =
+            `${stack.name || ""}\n${stack.hashes.join("\n")}`.toLowerCase();
     });
 }
 function initializeWebsite() {
@@ -344,7 +364,7 @@ function getFilteredCards() {
     const grade = elements.grade.value;
     const rarity = elements.rarity.value;
     const cardSet = elements.set.value;
-    const cards = getCards().filter(card =>
+    const cards = cardStacks.filter(card =>
         (!grade || card.grade === grade) &&
         (!rarity || card.rarity === rarity) &&
         (!cardSet || card.card_set === cardSet) &&
@@ -362,13 +382,17 @@ const SORTERS = {
     quantity: (a, b) => getQuantity(b) - getQuantity(a)
 };
 function sortCards(cards) {
-    return cards.sort(SORTERS[elements.sort.value] || SORTERS.name);
+    const primary = SORTERS[elements.sort.value] || SORTERS.name;
+    return cards.sort((a, b) =>
+        primary(a, b) || SORTERS.name(a, b) || SORTERS.grade(a, b));
 }
 function renderCards() {
     visibleCards = getFilteredCards();
     renderedCount = 0;
+    const total = visibleCards.reduce((sum, c) => sum + c.quantity, 0);
     elements.browserCount.textContent =
-        `${formatNumber(visibleCards.length)} cards`;
+        `${formatNumber(total)} cards · ` +
+        `${formatNumber(visibleCards.length)} stacks`;
     elements.activeFilters.textContent =
         getActiveFilterDescription();
     elements.emptyState.classList.toggle(
@@ -419,12 +443,31 @@ function getActiveFilterDescription() {
         ? filters.join(" · ")
         : "Showing all cards";
 }
+function renderHashes(hashes) {
+    const search = elements.search.value.trim().toLowerCase();
+    const matches = hash => Boolean(search) && hash.toLowerCase().includes(search);
+    const rows = [...hashes]
+        .sort((a, b) => matches(b) - matches(a))
+        .map(value => {
+            const hash = escapeHTML(value);
+            return `
+                <div class="card-hash">
+                    <code title="${hash}">${hash}</code>
+                    <button class="copy-button" data-hash="${hash}">
+                        Copy ID
+                    </button>
+                </div>
+            `;
+        });
+    return rows.length
+        ? `<div class="hash-list">${rows.join("")}</div>`
+        : `<div class="card-hash"><code>No hash ID</code></div>`;
+}
 function renderCard(card) {
     const name = escapeHTML(card.name);
     const cardSet = escapeHTML(card.card_set);
     const grade = escapeHTML(card.grade);
     const rarity = escapeHTML(card.rarity);
-    const hash = escapeHTML(card.hash_id);
     const quantity = formatNumber(card.quantity);
     const image = card.image
         ? `
@@ -464,18 +507,7 @@ function renderCard(card) {
                     <span class="card-tag">${rarity}</span>
                     <span class="card-tag">#${escapeHTML(card.card_number)}</span>
                 </div>
-                <div class="card-hash">
-                    <code title="${hash}">
-                        ${hash || "No hash ID"}
-                    </code>
-                    <button
-                        class="copy-button"
-                        data-hash="${hash}"
-                        ${hash ? "" : "disabled"}
-                    >
-                        Copy ID
-                    </button>
-                </div>
+                ${renderHashes(card.hashes)}
             </div>
         </article>
     `;
