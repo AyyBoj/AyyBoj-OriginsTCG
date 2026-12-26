@@ -1,24 +1,19 @@
 [
     {"name": "Obliterate", "rarity": "Prestige IV", "card_set": "Myths & Legends", "grade": "Any"},
     {"name": "Dracula", "rarity": "Prestige IV", "card_set": "Myths & Legends", "grade": "Any"},
-
     {"name": "Dorothy", "rarity": "Prestige III", "card_set": "Myths & Legends", "grade": "Any"},
     {"name": "Dracula", "rarity": "Prestige III", "card_set": "Myths & Legends", "grade": "Any"},
     {"name": "King Arthur", "rarity": "Prestige III", "card_set": "Myths & Legends", "grade": "Any"},
     {"name": "Mulan", "rarity": "Prestige III", "card_set": "Myths & Legends", "grade": "Any"},
     {"name": "Van Helsing", "rarity": "Prestige III", "card_set": "Myths & Legends", "grade": "Any"},
-
     {"name": "Big Bad Wolf", "rarity": "Prestige I", "card_set": "Myths & Legends", "grade": "10"},
     {"name": "Galahad", "rarity": "Prestige I", "card_set": "Myths & Legends", "grade": "10"},
     {"name": "Huntsman", "rarity": "Prestige I", "card_set": "Myths & Legends", "grade": "10"},
     {"name": "Little John", "rarity": "Prestige I", "card_set": "Myths & Legends", "grade": "10"},
-
     {"name": "Boogeyman", "rarity": "Prestige II", "card_set": "Myths & Legends", "grade": "10"},
     {"name": "Mary", "rarity": "Prestige II", "card_set": "Myths & Legends", "grade": "10"},
-
     {"name": "Mulan", "rarity": "Prestige III", "card_set": "Myths & Legends", "grade": "10"},
     {"name": "Van Helsing", "rarity": "Prestige III", "card_set": "Myths & Legends", "grade": "10"},
-
     {"name": "Aladdin", "rarity": "Prestige I", "card_set": "Myths & Legends", "grade": "10E"},
     {"name": "Baby Bear", "rarity": "Prestige I", "card_set": "Myths & Legends", "grade": "10E"},
     {"name": "Bandersnatch", "rarity": "Prestige I", "card_set": "Myths & Legends", "grade": "10E"},
@@ -38,7 +33,6 @@
     {"name": "Scarecrow", "rarity": "Prestige I", "card_set": "Myths & Legends", "grade": "10E"},
     {"name": "Shield Maiden", "rarity": "Prestige I", "card_set": "Myths & Legends", "grade": "10E"},
     {"name": "Three Not So Little Pigs", "rarity": "Prestige I", "card_set": "Myths & Legends", "grade": "10E"},
-
     {"name": "Beauty", "rarity": "Prestige II", "card_set": "Myths & Legends", "grade": "10E"},
     {"name": "Boitata", "rarity": "Prestige II", "card_set": "Myths & Legends", "grade": "10E"},
     {"name": "Boogeyman", "rarity": "Prestige II", "card_set": "Myths & Legends", "grade": "10E"},
@@ -49,7 +43,6 @@
     {"name": "Stroke of Midnight", "rarity": "Prestige II", "card_set": "Myths & Legends", "grade": "10E"},
     {"name": "Trash for Treasure", "rarity": "Prestige II", "card_set": "Myths & Legends", "grade": "10E"},
     {"name": "Wicked Stepmother", "rarity": "Prestige II", "card_set": "Myths & Legends", "grade": "10E"},
-
     {"name": "Dracula", "rarity": "Prestige III", "card_set": "Myths & Legends", "grade": "10E"},
     {"name": "King Arthur", "rarity": "Prestige III", "card_set": "Myths & Legends", "grade": "10E"},
     {"name": "Mulan", "rarity": "Prestige III", "card_set": "Myths & Legends", "grade": "10E"},
