@@ -62,8 +62,10 @@ function getQuantity(card) {
 }
 async function loadCollection() {
     try {
+        console.time("Collection fetch");
         const response = await fetch(DATA_URL, {
             cache: "default"
+        console.timeEnd("Collection fetch");
         });
         if (!response.ok) {
             throw new Error(
@@ -489,4 +491,6 @@ elements.cardGrid.addEventListener("click", async event => {
         }, 1200);
     }
 });
+console.time("Script execution");
 loadCollection();
+console.timeEnd("Script execution");
