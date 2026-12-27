@@ -119,13 +119,16 @@ function prepareCards() {
         }
         stack.quantity += getQuantity(card);
         if (card.hash_id) {
-            stack.hashes.push(String(card.hash_id));
+            stack.hashes.push({
+                id: String(card.hash_id),
+                marketable: card.marketable
+            });
         }
     });
     cardStacks = [...stacks.values()];
     cardStacks.forEach(stack => {
         stack.searchText =
-            `${stack.name || ""}\n${stack.hashes.join("\n")}`.toLowerCase();
+            `${stack.name || ""}\n${stack.hashes.map(h => h.id).join("\n")}`.toLowerCase();
     });
 }
 function initializeWebsite() {
@@ -443,16 +446,25 @@ function getActiveFilterDescription() {
         ? filters.join(" · ")
         : "Showing all cards";
 }
+function renderStatus(marketable) {
+    if (typeof marketable !== "boolean") {
+        return "";
+    }
+    return marketable
+        ? `<span class="trade-status tradeable">Tradeable</span>`
+        : `<span class="trade-status cooldown">On Cooldown</span>`;
+}
 function renderHashes(hashes) {
     const search = elements.search.value.trim().toLowerCase();
     const matches = hash => Boolean(search) && hash.toLowerCase().includes(search);
     const rows = [...hashes]
-        .sort((a, b) => matches(b) - matches(a))
-        .map(value => {
-            const hash = escapeHTML(value);
+        .sort((a, b) => matches(b.id) - matches(a.id))
+        .map(({ id, marketable }) => {
+            const hash = escapeHTML(id);
             return `
                 <div class="card-hash">
                     <code title="${hash}">${hash}</code>
+                    ${renderStatus(marketable)}
                     <button class="copy-button" data-hash="${hash}">
                         Copy ID
                     </button>

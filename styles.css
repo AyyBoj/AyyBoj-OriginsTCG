@@ -839,3 +839,10 @@ button {
 .hash-list .card-hash{
     padding-bottom: 11px;
 }
+/*Trade status for Inv Browse*/
+.trade-status{
+    font-size: 11px;
+    white-space: nowrap;
+}
+.trade-status.tradeable {color: #4ade80;}
+.trade-status.cooldown  {color: #fbbf24;}
