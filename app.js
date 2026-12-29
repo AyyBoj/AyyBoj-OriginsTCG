@@ -198,19 +198,52 @@ function renderWishlist() {
         wishlistData.length > 0
     );
     elements.wishlistBody.innerHTML = wishlistData
-        .map(card => `
-            <tr>
-                <td>
-                    <span class="matrix-name">
-                        ${escapeHTML(card.name)}
-                    </span>
-                </td>
-                <td>${escapeHTML(card.rarity)}</td>
-                <td>${escapeHTML(card.card_set)}</td>
-                <td>${escapeHTML(card.grade)}</td>
-            </tr>
-        `)
+        .map(renderWishlistCard)
         .join("");
+}
+function findImage(wanted) {
+    if (wanted.image) {
+        return wanted.image.startsWith("http")
+            ? wanted.image
+            : `https://community.steamstatic.com/economy/image/${wanted.image}/512fx512f`;
+    }
+    const key = value => String(value || "").trim().toLowerCase();
+    const sameName = getCards().filter(
+        card => card.image && key(card.name) === key(wanted.name));
+    const sameSet = sameName.find(
+        card => key(card.card_set) === key(wanted.card_set));
+    return (sameSet || sameName[0])?.image;
+}
+function renderWishlistCard(wanted) {
+    const name = escapeHTML(wanted.name);
+    const grade = String(wanted.grade ?? "").trim();
+    const src = findImage(wanted);
+    const colors = grade.toUpperCase() === "10E"
+        ? "background:#000; color:#fff"
+        : "background:#fff; color:#000";
+    const badge = grade
+        ? `<span class="card-quantity" style="${colors}">${escapeHTML(grade)}</span>`
+        : "";
+    const image = src
+        ? `<img src="${escapeHTML(src)}" alt="${name}" loading="lazy" decoding="async"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+           <span class="artwork-placeholder" style="display:none">Artwork unavailable</span>`
+        : `<span class="artwork-placeholder">Artwork unavailable</span>`;
+    return `
+        <article class="card-item">
+            <div class="card-artwork">
+                ${image}
+                ${badge}
+            </div>
+            <div class="card-details">
+                <h3 class="card-title">${name}</h3>
+                <div class="card-tags wishlist-tags">
+                    <span class ="card-tag"> ${escapeHTML(wanted.rarity)} </span>
+                    <span class ="card-tag"> ${escapeHTML(wanted.card_set)} </span>
+                </div>
+            </div>
+        </article>
+    `;
 }
 function setupNavigation() {
     document.querySelectorAll(".nav-button").forEach(button => {

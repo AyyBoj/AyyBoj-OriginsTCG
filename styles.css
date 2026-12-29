@@ -153,7 +153,7 @@ button {
 }
 
 .intro-description {
-    margin: 10px 0 1;
+    margin: 10px 0 1px;
     color: var(--text-secondary);
     font-size: 13px;
 }
@@ -471,13 +471,10 @@ button {
     background: rgba(12, 14, 20, 0.88);
     color: var(--text-primary);
 
-    font-size: 15px;
-    font-weight: 700;
+    font-size: 16px;
+    font-weight: 800;
 }
 
-.card-details {
-    padding: 14px;
-}
 
 .card-title {
     margin: 0;
@@ -503,13 +500,13 @@ button {
 }
 
 .card-tag {
-    padding: 4px 7px;
+    padding: 2px 10px;
 
     border: 1px solid var(--border);
-    border-radius: 4px;
+    border-radius: 5px;
 
     color: var(--text-secondary);
-    font-size: 14px;
+    font-size: 15px;
 }
 
 .card-hash {
@@ -590,8 +587,8 @@ button {
     font-size: 9px;
     letter-spacing: 1px;
 }
-/* Desktop sizing adjustments */
 
+/* Desktop sizing adjustments */
 .header-inner,
 .page-container {
     max-width: 1700px;
@@ -681,7 +678,7 @@ button {
 }
 
 .card-details {
-    padding: 17px;
+    padding: 15px;
 }
 
 .card-title {
@@ -689,11 +686,6 @@ button {
 }
 
 .card-set {
-    font-size: 15px;
-}
-
-.card-tag {
-    padding: 5px 8px;
     font-size: 15px;
 }
 
@@ -816,21 +808,12 @@ button {
         font-size: 11px;
     }
 }
-/* Wishlist */
-.wishlist-table {
-    width: 100%;
-    min-width: 600px;
-}
-.wishlist-table th,
-.wishlist-table td {
-    text-align: left;
-}
 /* Hash List */
 .hash-list {
     max-height: 140px;
     overflow-y: auto;
     padding-right: 10px;
-    margin-bottom: 1px
+    margin-bottom: 1px;
     scrollbar-gutter: stable;
     scrollbar-width: thin;
 
@@ -846,3 +829,26 @@ button {
 }
 .trade-status.tradeable {color: #4ade80;}
 .trade-status.cooldown  {color: #fbbf24;}
+
+/* Narrow cards: give the hash its own line */
+@media (max-width: 600px) {
+    .card-hash {
+        flex-wrap: wrap;
+    }
+    .card-hash code {
+        flex-basis: 100%;
+        font-size: 11px;
+    }
+}
+
+/* Wishlist tags */
+.wishlist-tags {
+    margin: 11px 0 0;
+}
+
+@media (max-width: 600px) {
+    .wishlist-tags .card-tag {
+        padding: 1px 5px;
+        font-size: 15px;
+    }
+}
